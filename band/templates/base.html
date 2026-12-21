@@ -1,22 +1,53 @@
 {% load static %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8">
-  <meta name="description" content="Dento - Dentist &amp; Medical HTML Template">
+  <meta name="description" content="Portafolio musical - JPS">
+  <meta name="robots" content="noindex, nofollow">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
   <!-- Title -->
   <title>JPS</title>
 
-  <!-- Favicon -->
-  <link rel="icon" href="{% static 'img/core-img/' %}">
-
   <!-- Core Stylesheet -->
-  <link rel="stylesheet" href="{% static 'css/style1.css' %}">
+  <link rel="stylesheet" href="{% static 'css/style1.css' %}?v=2">
 
+  <!-- Ajustes para celular -->
+  <style>
+    html, body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    iframe {
+      width: 100% !important;
+      max-width: 100% !important;
+      aspect-ratio: 16 / 9;
+      height: auto !important;
+      border: 0;
+    }
+
+    @media (max-width: 767px) {
+      .bg-img {
+        background-attachment: scroll !important;
+        background-position: center center !important;
+        background-size: cover !important;
+      }
+
+      .container {
+        padding-left: 16px;
+        padding-right: 16px;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -29,16 +60,12 @@
 
   <!-- ***** Header Area Start ***** -->
   <header class="header-area">
-    <!-- Top Header Area -->
-    
-    <!-- Top Header End -->
+  </header>
+  <!-- ***** Header Area End ***** -->
 
-    <!-- Main Header Start -->
+  {% block content %}
+  {% endblock %}
 
-
-{% block content %}
-
-{% endblock %}
   <!-- ***** Footer Area Start ***** -->
   <footer class="footer-area bg-img bg-gradient-overlay" style="background-image: url({% static 'img/bg-img/marzia.jpg' %});">
     <div class="container">
@@ -46,7 +73,6 @@
         <!-- Single Footer Widget -->
         <div class="col-12 col-sm-6 col-lg-4">
           <div class="single-footer-widget">
-            <a href="./home.html" class="d-block mb-4"><img src="{% static 'img/core-img/' %}" alt=""></a>
             <p>Etiam sutor risus, dapibus act elefend katen, lacinia sitamet denim. Mauris sagittis kansa interdum dignissim.</p>
             <div class="footer-contact">
               <p><i class="icon_pin"></i> Cra 8H # 166-72. Bogotá, Colombia</p>
@@ -56,8 +82,6 @@
           </div>
         </div>
 
-        <!-- Single Footer Widget -->
-       
         <!-- Single Footer Widget -->
         <div class="col-12 col-sm-6 col-lg">
           <div class="single-footer-widget">
