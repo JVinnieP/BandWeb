@@ -1533,4 +1533,26 @@ ul {
   transform: translateY(-1px);
 }
 
+.epk-btn,
+.epk-btn:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 24px;
+  border: 1.5px solid #ffffff;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.epk-btn:hover,
+.epk-btn:focus-visible {
+  background-color: #ffffff;
+  color: #111111;
+}
+
 /*# sourceMappingURL=style.css.map */
