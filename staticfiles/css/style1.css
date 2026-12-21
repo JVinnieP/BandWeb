@@ -1479,5 +1479,23 @@ ul {
   .contact-form textarea.form-control {
     height: 110px;
     padding: 15px; }
+.social-links {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 16px;
+}
 
+.social-links a,
+.social-links a:visited {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.social-links svg {
+  stroke: #ffffff;
+}
 /*# sourceMappingURL=style.css.map */
