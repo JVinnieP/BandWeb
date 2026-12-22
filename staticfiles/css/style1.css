@@ -1647,4 +1647,20 @@ ul {
     transform: none !important;
   }
 }
-/*# sourceMappingURL=style.css.map */
+/*# sorceMappingURL=style.css.map */
+
+/* Fondo con textura de papel arrugado */
+section:has(.about-us-content),
+div:has(> .container > .row > div > .about-us-content) {
+  background-color: rgba(248, 247, 244, 0.85) !important;
+  background-image: url("../img/core-img/papelarr1.jpeg") !important;
+  background-blend-mode: lighten !important;
+  background-size: cover !important;
+  background-position: center !important;
+  border-top: 1px solid #e5e4df;
+  border-bottom: 1px solid #e5e4df;
+}
+
+.about-us-content {
+  background-color: transparent !important;
+}
